@@ -7,3 +7,4 @@ React\react-home.code-workspace 선택
 ### 터미널에서 npm install 입력 후 node_modules 폴더 설치
 ### 터미널에서 npm start 입력 후 서버 실행 확인
 ### **추가 : 터미널에서 npm install react-router-dom
+### **추가 : 터미널에서 npm install react-datepicker date-fns
