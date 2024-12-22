@@ -9,5 +9,6 @@ React\react-home.code-workspace 선택
 ### **추가 : 터미널에서 npm install react-router-dom
 ### **추가 : 터미널에서 npm install jwt-decode
 ### **추가 : 터미널에서 npm install react-range
+### **추가 : 터미널에서 npm install react-naver-maps
 
 ### 터미널에서 npm start 입력 후 서버 실행 확인
